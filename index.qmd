@@ -1,5 +1,21 @@
 ---
-title: "miamurray50.github.io"
+title: "Mia Murray"
+image: media/headshot.jpeg
+toc: false
+about: 
+  template: trestles
+  image-shape: rectangle
+  image-width: 17em
+  links:
+    - text: LinkedIn
+      href: https://www.linkedin.com/in/murraymia/
+    - text: BlueSky
+      href: https://bsky.app/profile/miatoulani.bsky.social
+    - text: Email
+      href: miamurray50@gmail.com
+---
+        
+# page content excluded for brevity ~
 ---
 
 This is a Quarto website.
