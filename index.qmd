@@ -12,10 +12,7 @@ about:
     - text: BlueSky
       href: https://bsky.app/profile/miatoulani.bsky.social
     - text: Email
-      href: miamurray50@gmail.com
----
-        
-# page content excluded for brevity ~
+      href: mailto:miamurray50@gmail.com
 ---
 
 This is a Quarto website.
